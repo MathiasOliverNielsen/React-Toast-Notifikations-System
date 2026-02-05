@@ -1,4 +1,3 @@
-import React from "react";
 import "./App.css";
 import { ToastProvider, useToast, ToastContainer } from "./components/ui/Toast";
 import type { ToastPosition } from "./components/ui/Toast";
